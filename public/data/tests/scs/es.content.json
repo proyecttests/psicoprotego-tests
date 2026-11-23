@@ -1,0 +1,142 @@
+{
+  "status": "draft-pending-clinical-review",
+  "drafted": "clinical-landing-writer-v2",
+  "draftedAt": "2026-11-23T20:00:00.000Z",
+  "auditedAt": "2026-11-23T20:00:00.000Z",
+  "lastEditedBy": null,
+  "clinicallyApprovedBy": null,
+  "clinicallyApprovedAt": null,
+  "hero": {
+    "title": "Escala de Autocompasión (SCS): cómo te tratas en los momentos difíciles",
+    "subtitle": "Cuando algo sale mal, hay quien se habla con dureza y quien se trata con la paciencia que tendría con un amigo. Veintiséis frases sobre cómo actúas contigo mismo/a en esos momentos: si te criticas o te cuidas, si te sientes solo/a en lo que te pasa o parte de algo que le ocurre a todo el mundo, si te quedas atrapado/a en lo que sientes o lo miras con cierta perspectiva.",
+    "clinicalContext": "Es una herramienta clínica de apoyo. Está pensada para usarse junto con un profesional, o para llevar un registro orientativo a una consulta.",
+    "badges": [
+      "Instrumento validado",
+      "26 preguntas",
+      "5-8 min",
+      "Sin registro",
+      "Datos en tu navegador"
+    ]
+  },
+  "whatItMeasures": {
+    "heading": "¿Qué mide este test?",
+    "body": "La Escala de Autocompasión (Self-Compassion Scale, SCS) mide la autocompasión: la forma de tratarse a uno mismo ante el sufrimiento, los fallos o las propias limitaciones. La desarrolló la psicóloga Kristin Neff en 2003 y es el cuestionario más utilizado para medir este concepto.\n\nTiene 26 frases que se responden de 1 (casi nunca) a 5 (casi siempre) y se agrupan en seis componentes, por pares opuestos: autoamabilidad frente a autojuicio (tratarse con cariño o con dureza), humanidad común frente a aislamiento (ver las dificultades como parte de la experiencia humana o sentirse solo/a en ellas) y mindfulness frente a sobreidentificación (mirar los sentimientos dolorosos con equilibrio o quedar arrastrado/a por ellos).\n\nEl resultado es la media de cada componente, de 1 a 5, y una media total en la que los tres componentes negativos cuentan al revés. La validaron en España García-Campayo y colaboradores en 2014."
+  },
+  "whoIsItFor": {
+    "heading": "¿A quién está dirigido?",
+    "body": "La SCS está dirigida a personas adultas. No es una prueba de cribado de ningún trastorno: describe una manera de relacionarse con uno mismo que se trabaja en muchas terapias, sobre todo en las basadas en mindfulness y en la compasión.\n\nResulta útil para quienes están en terapia y quieren registrar con su profesional cómo se tratan en los momentos difíciles, o ver si eso cambia a lo largo del proceso. También la utilizan profesionales clínicos y estudiantes de ciencias de la salud para familiarizarse con el instrumento.",
+    "indications": [
+      "Personas adultas en terapia que quieran registrar, con su profesional, cómo se tratan cuando algo sale mal.",
+      "Personas en seguimiento, por ejemplo en programas de mindfulness o de compasión, que quieran ver con su profesional si cambia su forma de tratarse.",
+      "Personas adultas que han decidido consultar y quieren llevar un registro orientativo a la primera cita.",
+      "Profesionales clínicos, estudiantes de Psicología o Medicina e investigadores que quieran consultar el instrumento y su validación."
+    ],
+    "limitations": [
+      "No es una herramienta diagnóstica ni mide ningún trastorno. No sustituye la valoración de un psicólogo/a.",
+      "No usamos punto de corte: no hay baremos españoles que permitan decir si una puntuación es alta o baja. Mostramos las medias para comentarlas con un profesional.",
+      "La validación española se hizo con estudiantes universitarios de ciencias de la salud de Zaragoza, una población joven, con estudios y sin problemas de salud mental conocidos. En otras personas el cuestionario puede funcionar de otra manera.",
+      "Hay un debate abierto sobre la puntuación total: algunos autores sostienen que los componentes negativos (autojuicio, aislamiento y sobreidentificación) miden sobre todo malestar y deberían leerse aparte de los positivos. Por eso mostramos también cada componente.",
+      "Como todo cuestionario autoinformado, depende de cuánto se da cuenta uno de cómo se trata, y puede influir el deseo de dar una buena imagen.",
+      "No está pensado para menores de edad."
+    ]
+  },
+  "howItWorks": {
+    "heading": "Cómo funciona",
+    "body": "El test consta de 26 frases sobre cómo actúas contigo mismo/a en momentos difíciles. Para cada una marcas con qué frecuencia te comportas así, de 1 (casi nunca) a 5 (casi siempre). No hay respuestas correctas o incorrectas: responde pensando en lo que sueles hacer, no en lo que te gustaría hacer.\n\nAl terminar ves la media total, de 1 a 5, y la media de cada uno de los seis componentes. No usamos punto de corte: el resultado no se clasifica como alto o bajo.\n\nEsta herramienta se usa típicamente en el marco de una terapia o un seguimiento. Si ya estás en consulta, tu profesional puede decirte si te conviene completarla; si todavía no has consultado, el resultado puede servirte como registro orientativo para una primera cita.",
+    "steps": [
+      "Respondes 26 frases sobre cómo te tratas en los momentos difíciles.",
+      "Para cada una marcas la frecuencia, de 1 (casi nunca) a 5 (casi siempre).",
+      "Puedes ir atrás si lo necesitas.",
+      "El sistema calcula automáticamente la media total y la de cada componente (de 1 a 5).",
+      "Ves tus medias, que puedes descargar en PDF."
+    ]
+  },
+  "validation": {
+    "heading": "Validación científica",
+    "body": "Kristin Neff publicó la Self-Compassion Scale en 2003, con estudiantes universitarios estadounidenses. El análisis factorial encontró seis componentes, por pares opuestos, y la escala mostró buena consistencia interna y estabilidad en el tiempo [1].\n\nLa versión española la validaron García-Campayo y colaboradores en 2014 con 268 estudiantes de Medicina, Enfermería y Fisioterapia de la Universidad de Zaragoza. El análisis factorial confirmatorio reprodujo los seis componentes; la consistencia interna fue de 0,87 en el total (alfa de Cronbach) y de entre 0,72 y 0,79 en los componentes, y la estabilidad a una o dos semanas, de 0,92. Como se esperaba, la puntuación total se relacionó con menos depresión, ansiedad y estrés y con más atención plena [2]. Los autores señalan que la muestra no representa a la población general: es joven, con estudios y del ámbito sanitario.\n\nHay un debate abierto sobre cómo puntuar la escala. Muris y Petrocchi sostienen, a partir de un metaanálisis, que los componentes negativos se relacionan con los problemas psicológicos más que los positivos y que sumarlos infla esa relación [3]. Neff y colaboradores, con 20 muestras y más de 11.000 personas, defienden el uso de la puntuación total junto con la de los seis componentes [4].\n\nEn esta herramienta no usamos punto de corte: mostramos la media total y la de cada componente para comentarlas con un profesional.",
+    "references": [
+      {
+        "id": 1,
+        "authors": "Neff KD",
+        "year": 2003,
+        "title": "The development and validation of a scale to measure self-compassion",
+        "journal": "Self and Identity",
+        "volume": "2",
+        "issue": "3",
+        "pages": "223–250",
+        "doi": "10.1080/15298860309027",
+        "url": "https://doi.org/10.1080/15298860309027"
+      },
+      {
+        "id": 2,
+        "authors": "Garcia-Campayo J, Navarro-Gil M, Andrés E, Montero-Marin J, López-Artal L, Demarzo MM",
+        "year": 2014,
+        "title": "Validation of the Spanish versions of the long (26 items) and short (12 items) forms of the Self-Compassion Scale (SCS)",
+        "journal": "Health Qual Life Outcomes",
+        "volume": "12",
+        "issue": "",
+        "pages": "4",
+        "doi": "10.1186/1477-7525-12-4",
+        "url": "https://doi.org/10.1186/1477-7525-12-4"
+      },
+      {
+        "id": 3,
+        "authors": "Muris P, Petrocchi N",
+        "year": 2017,
+        "title": "Protection or vulnerability? A meta-analysis of the relations between the positive and negative components of self-compassion and psychopathology",
+        "journal": "Clin Psychol Psychother",
+        "volume": "24",
+        "issue": "2",
+        "pages": "373–383",
+        "doi": "10.1002/cpp.2005",
+        "url": "https://doi.org/10.1002/cpp.2005"
+      },
+      {
+        "id": 4,
+        "authors": "Neff KD, Tóth-Király I, Yarnell LM, Arimitsu K, Castilho P, Ghorbani N, et al.",
+        "year": 2019,
+        "title": "Examining the factor structure of the Self-Compassion Scale in 20 diverse samples: support for use of a total score and six subscale scores",
+        "journal": "Psychol Assess",
+        "volume": "31",
+        "issue": "1",
+        "pages": "27–45",
+        "doi": "10.1037/pas0000629",
+        "url": "https://doi.org/10.1037/pas0000629"
+      }
+    ]
+  },
+  "interpretation": {
+    "heading": "Qué hacer con tu resultado",
+    "body": "La media total va de 1 a 5: cuanto más alta, más autocompasión según la escala. En la validación española, con estudiantes universitarios, la media rondó el 3. No la clasificamos como alta o baja, porque no hay baremos españoles que lo permitan.\n\nSuele ser más útil mirar los componentes que el total. Por ejemplo, alguien puede tratarse con bastante cariño y, a la vez, criticarse mucho cuando falla; o sentirse muy solo/a en sus dificultades aunque las mire con perspectiva. En autojuicio, aislamiento y sobreidentificación, una media más alta indica más de ese aspecto.\n\nEs información para llevar a consulta. Si estás en terapia, comentarla con tu psicólogo/a puede ayudar a poner palabras a cómo te hablas cuando las cosas van mal. Si quieres trabajarlo y no tienes psicólogo/a de referencia, en Psicoprotego podemos ayudarte a empezar.\n\nSi en algún momento sientes que no puedes mantenerte a salvo o piensas en hacerte daño, en España puedes llamar al **024** (línea de atención a la conducta suicida, gratuita, 24 horas) o, si estás en peligro, al **112**."
+  },
+  "faq": [
+    {
+      "q": "¿Es un diagnóstico?",
+      "a": "No. La SCS no mide ningún trastorno: describe cómo te tratas en los momentos difíciles. Interpretar el resultado en tu situación corresponde a un profesional."
+    },
+    {
+      "q": "¿Qué es la autocompasión? ¿Es lo mismo que la autoestima o que tenerse lástima?",
+      "a": "No. La autocompasión es tratarse con amabilidad cuando las cosas van mal, reconocer que equivocarse y sufrir forma parte de la vida de todo el mundo y mirar el malestar sin dejarse arrastrar por él. La autoestima tiene más que ver con cómo se valora uno; la autocompasión, con cómo se trata, sobre todo cuando no se siente a la altura. Tampoco es autocomplacencia ni lástima de uno mismo."
+    },
+    {
+      "q": "¿Por qué algunas frases puntúan al revés?",
+      "a": "Porque la escala combina componentes positivos (autoamabilidad, humanidad común y mindfulness) y negativos (autojuicio, aislamiento y sobreidentificación). En la media total, los negativos cuentan al revés; en el desglose ves cada componente tal cual, y en los negativos una media más alta indica más de ese aspecto."
+    },
+    {
+      "q": "¿Quedan guardadas mis respuestas?",
+      "a": "No. Tus respuestas se procesan en tu navegador y no salen de él: no llegan a nuestros servidores ni a Google Analytics. Desaparecen al cerrar la pestaña, y puedes borrarlas antes con «Borrar mis respuestas». Solo tú decides qué hacer con el resultado."
+    },
+    {
+      "q": "¿Puedo compartirlo con mi psicólogo/a?",
+      "a": "Sí. Puedes descargar el resultado en PDF y llevarlo a tu consulta. Es una forma práctica de aportar contexto, aunque el/la profesional hará su propia valoración."
+    },
+    {
+      "q": "¿Debo ir al psicólogo o al médico de cabecera?",
+      "a": "La autocompasión se trabaja sobre todo en psicoterapia, así que lo indicado es un psicólogo/a. Si además hay tristeza, ansiedad o malestar que te preocupan, el médico/a de familia también puede ser un primer paso. Lo que no debería decidirlo es el resultado de este cuestionario."
+    }
+  ],
+  "privacy": {
+    "heading": "Privacidad",
+    "body": "Tus respuestas son confidenciales: se calculan en tu navegador y no salen de él. No se envían a nuestros servidores ni a Google Analytics, y desaparecen al cerrar la pestaña o al pulsar «Borrar mis respuestas». Decides tú qué hacer con el resultado: puedes descargar un PDF para llevarlo a tu médico/a o terapeuta, o simplemente cerrar la pestaña."
+  }
+}

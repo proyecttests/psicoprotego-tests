@@ -307,5 +307,29 @@
     "hooks": {
       "es": ""
     }
+  },
+  {
+    "testId": "scs",
+    "category": "psychometric",
+    "condition": "autocompasion",
+    "tags": [
+      "validado-clinicamente",
+      "adultos",
+      "likert",
+      "26-items",
+      "bienestar"
+    ],
+    "availableLangs": [
+      "es"
+    ],
+    "validated": true,
+    "timeToComplete": "5-8 min",
+    "itemCount": 26,
+    "names": {
+      "es": "Escala de Autocompasión (SCS, 26 ítems)"
+    },
+    "hooks": {
+      "es": ""
+    }
   }
 ]

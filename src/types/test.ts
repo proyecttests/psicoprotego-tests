@@ -155,6 +155,20 @@ export interface TestDefinition {
   crisisCriteria?: CrisisCriteria
   /** Cómo se pintan las escalas de más de 5 opciones: rejilla (por defecto) o barra deslizante */
   likertDisplay?: 'grid' | 'slider'
+  /** Subescalas para `scoreSubscaleMeans` (SCS) */
+  subscales?: Subscale[]
+}
+
+/** Subescala de un test que puntúa por medias (`scoreSubscaleMeans`) */
+export interface Subscale {
+  key: string
+  label: string
+  /** IDs de las preguntas que la forman */
+  items: string[]
+  /** Cuenta invertida en el total (componentes negativos de la SCS) */
+  reverseInTotal?: boolean
+  /** Las subescalas del mismo grupo van en la misma línea del resultado */
+  group?: number
 }
 
 /**
@@ -398,6 +412,8 @@ export interface TestLangFile {
   examplesHint?: string
   /** Cómo se pintan las escalas de más de 5 opciones: rejilla (por defecto) o barra deslizante */
   likertDisplay?: 'grid' | 'slider'
+  /** Subescalas para `scoreSubscaleMeans` (SCS) */
+  subscales?: Subscale[]
   results: {
     normal: Record<string, NormalMessage>
     crisis: CrisisMessage

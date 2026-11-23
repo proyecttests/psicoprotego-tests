@@ -194,6 +194,7 @@ const TestContainer: React.FC<TestContainerProps> = ({ testId, lang = 'es' }) =>
           instructions:     langData.instructions,
           responseOptions:  langData.responseOptions,
           likertDisplay:    langData.likertDisplay,
+          subscales:        langData.subscales,
         }
 
         // 4. Build messages map compatible with scoringFunctions format

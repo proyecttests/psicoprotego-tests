@@ -1,0 +1,90 @@
+{
+  "id": "scs",
+  "availableLangs": [
+    "es"
+  ],
+  "category": "psychometric",
+  "condition": "autocompasion",
+  "slug": "escala-autocompasion-scs",
+  "tags": [
+    "validado-clinicamente",
+    "adultos",
+    "likert",
+    "26-items",
+    "bienestar"
+  ],
+  "originalInstrument": "Self-Compassion Scale (SCS)",
+  "use": [
+    "clinical_screening"
+  ],
+  "measures": [
+    "self_compassion"
+  ],
+  "validated": true,
+  "validation": {
+    "isValidated": true,
+    "references": [
+      {
+        "doi": "10.1080/15298860309027",
+        "authors": "Neff KD",
+        "year": 2003,
+        "journal": "Self and Identity",
+        "volume": "2",
+        "issue": "3",
+        "pages": "223-250",
+        "title": "The development and validation of a scale to measure self-compassion"
+      },
+      {
+        "doi": "10.1186/1477-7525-12-4",
+        "authors": "Garcia-Campayo J, Navarro-Gil M, Andrés E, Montero-Marin J, López-Artal L, Demarzo MM",
+        "year": 2014,
+        "journal": "Health and Quality of Life Outcomes",
+        "volume": "12",
+        "issue": "",
+        "pages": "4",
+        "title": "Validation of the Spanish versions of the long (26 items) and short (12 items) forms of the Self-Compassion Scale (SCS)"
+      }
+    ],
+    "spanishValidation": {
+      "available": true,
+      "note": "Garcia-Campayo J, Navarro-Gil M, Andrés E, Montero-Marin J, López-Artal L, Demarzo MM (2014). Health and Quality of Life Outcomes 12:4 (CC BY 2.0). 268 estudiantes de Medicina, Enfermería y Fisioterapia de la Universidad de Zaragoza (forma de 26 ítems). Alfa total 0,87 (subescalas 0,72-0,79); test-retest (CCI) 0,92; el análisis factorial confirmatorio reproduce los seis factores. Muestra no clínica y de alto nivel educativo. Texto: Anexo 1 del material adicional. Sin punto de corte."
+    }
+  },
+  "validationDetails": {
+    "original": {
+      "lang": "en",
+      "reference": "Neff KD (2003)",
+      "journal": "Self and Identity, 2(3), 223-250",
+      "doi": "10.1080/15298860309027"
+    },
+    "translations": {
+      "es": {
+        "validated": true,
+        "reference": "Garcia-Campayo et al., 2014"
+      },
+      "en": {
+        "validated": true,
+        "reference": "Original instrument"
+      }
+    }
+  },
+  "authorship": {
+    "author": "emmanuel",
+    "reviewedBy": "cristina"
+  },
+  "ageRange": {
+    "min": 18,
+    "max": null
+  },
+  "selfAdministrable": true,
+  "timeToComplete": "5-8 min",
+  "itemCount": 26,
+  "itemType": "likert_5",
+  "scoringRange": {
+    "min": 1,
+    "max": 5
+  },
+  "cutoffs": {},
+  "copyright": "free_use",
+  "copyrightNotice": "Self-Compassion Scale © Kristin D. Neff, uso libre para cualquier fin citando a Neff (2003). Versión española: Garcia-Campayo et al. (2014), Health and Quality of Life Outcomes 12:4, licencia CC BY 2.0."
+}

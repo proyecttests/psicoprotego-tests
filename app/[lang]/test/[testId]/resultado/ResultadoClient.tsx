@@ -111,6 +111,7 @@ export default function ResultadoClient({ lang, testId }: ResultadoClientProps) 
           questions: langData.questions as import('@/utils/scoringFunctions').QuestionWithScoring[],
           scoring:  langData.scoring,
           crisisCriteria: langData.crisisCriteria,
+          subscales: langData.subscales,
         }
 
         const messages = { [testId]: { [resolvedLang]: langData.results } }

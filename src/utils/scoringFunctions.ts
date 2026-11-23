@@ -22,7 +22,7 @@
  *  JSON actual de tests (que no tiene scoring.method por pregunta).
  */
 
-import type { CrisisCriteria } from '@/types/test'
+import type { CrisisCriteria, Subscale } from '@/types/test'
 
 // ── Tipos internos extendidos ─────────────────────────────────────────────────
 
@@ -611,6 +611,50 @@ export const scoreAUDIT: ScoringFunction = (testData, answers, messages, lang = 
   return base
 }
 
+/**
+ * Media por subescalas (SCS, Neff 2003): cada subescala es la media de sus ítems; el total es la
+ * media de las subescalas, con las marcadas `reverseInTotal` invertidas (min + max − media).
+ * Las medias se redondean a un decimal. Sin punto de corte: una sola categoría en `scoring`.
+ * Las subescalas, sin invertir, van en `notes`, una línea por grupo.
+ */
+export const scoreSubscaleMeans: ScoringFunction = (testData, answers, messages, lang = 'es') => {
+  const subscales = (testData.subscales as Subscale[] | undefined) ?? []
+  const scaleOf = (id: string) => testData.questions.find((q) => q.id === id)?.scale ?? { min: 0, max: 3 }
+  const round1 = (x: number) => Math.round(x * 10) / 10
+  const means = subscales.map((s) => {
+    const values = s.items.map((id) => answers[id]).filter((v): v is number => typeof v === 'number')
+    return values.length > 0 ? values.reduce((a, b) => a + b, 0) / values.length : null
+  })
+  const forTotal = subscales.flatMap((s, i) => {
+    const m = means[i]
+    if (m === null) return []
+    const { min, max } = scaleOf(s.items[0])
+    return [s.reverseInTotal ? min + max - m : m]
+  })
+  const score = forTotal.length > 0 ? round1(forTotal.reduce((a, b) => a + b, 0) / forTotal.length) : null
+  const category = score === null ? null : findCategory(score, testData.scoring)
+  const normal = (messages?.[testData.id] as Record<string, Record<string, unknown>> | undefined)?.[lang]?.['normal'] as
+    | Record<string, { title: string; body: string; recommendation: string }>
+    | undefined
+  const resolved = category ? normal?.[category.messageKey] : undefined
+  const groups = [...new Set(subscales.map((s) => s.group ?? 0))]
+  const notes = groups.map((g) =>
+    subscales
+      .map((s, i) => ({ s, m: means[i] }))
+      .filter(({ s, m }) => (s.group ?? 0) === g && m !== null)
+      .map(({ s, m }) => `${s.label}: ${formatScore(round1(m as number))} de ${scaleOf(s.items[0]).max}`)
+      .join(' · '),
+  ).filter(Boolean)
+  return {
+    score,
+    category,
+    redFlags:   [],
+    urgency:    'none',
+    resultType: 'NORMAL',
+    message:    resolved ? { ...resolved, notes } : undefined,
+  }
+}
+
 // ── Registry de funciones de scoring ─────────────────────────────────────────
 
 /**
@@ -630,6 +674,7 @@ const SCORING_REGISTRY: Record<string, ScoringFunction> = {
   scoreMean,
   scoreITQ,
   scoreAUDIT,
+  scoreSubscaleMeans,
   // scorePSS10: scorePSS10,  ← ejemplo para test con lógica especial
 }
 
@@ -641,12 +686,12 @@ const SCORING_REGISTRY: Record<string, ScoringFunction> = {
  * las marcadas con `scoring.method: 'none'`.
  *
  * @param questions - Preguntas del test
- * @param scoringFunction - Con `scoreMean`, el máximo es el de un ítem (DES-II = 100)
+ * @param scoringFunction - Con `scoreMean` y `scoreSubscaleMeans`, el máximo es el de un ítem (DES-II = 100)
  * @returns Máximo teórico (GAD-7 = 21, PHQ-9 = 27)
  */
 export function getMaxScore(questions: QuestionWithScoring[], scoringFunction?: string): number {
   const scored = scoredQuestions(questions)
-  if (scoringFunction === 'scoreMean') return Math.max(0, ...scored.map((q) => q.scale?.max ?? 3))
+  if (scoringFunction === 'scoreMean' || scoringFunction === 'scoreSubscaleMeans') return Math.max(0, ...scored.map((q) => q.scale?.max ?? 3))
   return scored.reduce((sum, q) => sum + (q.scale?.max ?? 3), 0)
 }
 

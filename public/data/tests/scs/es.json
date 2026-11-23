@@ -1,0 +1,403 @@
+{
+  "id": "scs",
+  "lang": "es",
+  "name": "Escala de Autocompasión (SCS, 26 ítems)",
+  "version": "1.0",
+  "scoringFunction": "scoreSubscaleMeans",
+  "disclaimerBefore": "Este cuestionario es orientativo. **No es un diagnóstico clínico ni sustituye la valoración de un profesional de la salud mental.** Recoge cómo sueles tratarte en los momentos difíciles: no hay respuestas correctas o incorrectas. Si tienes dudas o malestar que te preocupa, consulta con un profesional.",
+  "instructions": "¿Cómo actúo habitualmente hacia mí mismo/a en momentos difíciles? Lea cada frase cuidadosamente antes de contestar e indique la frecuencia con que se comporta de la manera indicada, de 1 (casi nunca) a 5 (casi siempre).",
+  "responseOptions": [
+    {
+      "value": 1,
+      "label": "1 · Casi nunca"
+    },
+    {
+      "value": 2,
+      "label": "2"
+    },
+    {
+      "value": 3,
+      "label": "3"
+    },
+    {
+      "value": 4,
+      "label": "4"
+    },
+    {
+      "value": 5,
+      "label": "5 · Casi siempre"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "likert",
+      "text": "Desapruebo mis propios defectos e incapacidades y soy crítico/a respecto a ellos.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q2",
+      "type": "likert",
+      "text": "Cuando me siento bajo/a de ánimo, tiendo a obsesionarme y a fijarme en todo lo que va mal.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q3",
+      "type": "likert",
+      "text": "Cuando las cosas me van mal, veo las dificultades como parte de lo que a todo el mundo le toca vivir.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q4",
+      "type": "likert",
+      "text": "Cuando pienso en mis deficiencias, tiendo a sentirme más separado/a y aislado/a del resto del mundo.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q5",
+      "type": "likert",
+      "text": "Trato de ser cariñoso/a conmigo mismo/a cuando siento malestar emocional.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q6",
+      "type": "likert",
+      "text": "Cuando fallo en algo importante para mí, me consumen los sentimientos de ineficacia.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q7",
+      "type": "likert",
+      "text": "Cuando estoy desanimado y triste, me acuerdo de que hay muchas personas en el mundo que se sienten como yo.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q8",
+      "type": "likert",
+      "text": "Cuando vienen épocas muy difíciles, tiendo a ser duro/a conmigo mismo/a.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q9",
+      "type": "likert",
+      "text": "Cuando algo me disgusta trato de mantener mis emociones en equilibrio.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q10",
+      "type": "likert",
+      "text": "Cuando me siento incapaz de alguna manera, trato de recordarme que casi todas las personas comparten sentimientos de incapacidad.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q11",
+      "type": "likert",
+      "text": "Soy intolerante e impaciente con aquellos aspectos de mi personalidad que no me gustan.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q12",
+      "type": "likert",
+      "text": "Cuando lo estoy pasando verdaderamente mal, me doy el cuidado y el cariño que necesito.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q13",
+      "type": "likert",
+      "text": "Cuando estoy bajo/a de ánimo, tiendo a pensar que, probablemente, la mayoría de la gente es más feliz que yo.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q14",
+      "type": "likert",
+      "text": "Cuando me sucede algo doloroso trato de mantener una visión equilibrada de la situación.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q15",
+      "type": "likert",
+      "text": "Trato de ver mis defectos como parte de la condición humana.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q16",
+      "type": "likert",
+      "text": "Cuando veo aspectos de mí mismo/a que no me gustan, me critico continuamente.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q17",
+      "type": "likert",
+      "text": "Cuando fallo en algo importante para mí, trato de ver las cosas con perspectiva.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q18",
+      "type": "likert",
+      "text": "Cuando realmente estoy en apuros, tiendo a pensar que otras personas lo tienen más fácil.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q19",
+      "type": "likert",
+      "text": "Soy amable conmigo mismo/a cuando estoy experimentando sufrimiento.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q20",
+      "type": "likert",
+      "text": "Cuando algo me molesta me dejo llevar por mis sentimientos.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q21",
+      "type": "likert",
+      "text": "Puedo ser un poco insensible hacia mí mismo/a cuando estoy experimentando sufrimiento.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q22",
+      "type": "likert",
+      "text": "Cuando me siento deprimido/a trato de observar mis sentimientos con curiosidad y apertura de mente.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q23",
+      "type": "likert",
+      "text": "Soy tolerante con mis propios defectos e imperfecciones o debilidades.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q24",
+      "type": "likert",
+      "text": "Cuando sucede algo doloroso tiendo a hacer una montaña de un grano de arena.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q25",
+      "type": "likert",
+      "text": "Cuando fallo en algo que es importante para mí, tiendo a sentirme solo en mi fracaso.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    },
+    {
+      "id": "q26",
+      "type": "likert",
+      "text": "Trato de ser comprensivo y paciente con aquellos aspectos de mi personalidad que no me gustan.",
+      "scale": {
+        "min": 1,
+        "max": 5,
+        "step": 1
+      }
+    }
+  ],
+  "subscales": [
+    {
+      "key": "autoamabilidad",
+      "label": "Autoamabilidad",
+      "items": [
+        "q5",
+        "q12",
+        "q19",
+        "q23",
+        "q26"
+      ],
+      "reverseInTotal": false,
+      "group": 1
+    },
+    {
+      "key": "autojuicio",
+      "label": "Autojuicio",
+      "items": [
+        "q1",
+        "q8",
+        "q11",
+        "q16",
+        "q21"
+      ],
+      "reverseInTotal": true,
+      "group": 1
+    },
+    {
+      "key": "humanidad",
+      "label": "Humanidad común",
+      "items": [
+        "q3",
+        "q7",
+        "q10",
+        "q15"
+      ],
+      "reverseInTotal": false,
+      "group": 2
+    },
+    {
+      "key": "aislamiento",
+      "label": "Aislamiento",
+      "items": [
+        "q4",
+        "q13",
+        "q18",
+        "q25"
+      ],
+      "reverseInTotal": true,
+      "group": 2
+    },
+    {
+      "key": "mindfulness",
+      "label": "Mindfulness",
+      "items": [
+        "q9",
+        "q14",
+        "q17",
+        "q22"
+      ],
+      "reverseInTotal": false,
+      "group": 3
+    },
+    {
+      "key": "sobreidentificacion",
+      "label": "Sobreidentificación",
+      "items": [
+        "q2",
+        "q6",
+        "q20",
+        "q24"
+      ],
+      "reverseInTotal": true,
+      "group": 3
+    }
+  ],
+  "scoring": [
+    {
+      "min": 1,
+      "max": null,
+      "category": "Media de tus respuestas",
+      "color": "green",
+      "messageKey": "mean"
+    }
+  ],
+  "results": {
+    "normal": {
+      "mean": {
+        "title": "Media de tus respuestas",
+        "body": "La puntuación total va de 1 a 5 y es la media de los seis componentes de la escala; en ella, el autojuicio, el aislamiento y la sobreidentificación cuentan al revés, de modo que una puntuación más alta indica más autocompasión. En la validación española, con estudiantes universitarios, la media rondó el 3. En esta herramienta no usamos punto de corte, así que el resultado no se clasifica como alto o bajo. Debajo tienes cada componente, también de 1 a 5: en autojuicio, aislamiento y sobreidentificación, una puntuación más alta indica más de ese aspecto.",
+        "recommendation": "Lo más útil suele ser mirar los componentes juntos, por ejemplo cuánto te criticas frente a cuánto te cuidas en los momentos difíciles, y comentarlo con un psicólogo/a si estás en terapia o piensas empezarla."
+      }
+    }
+  },
+  "landing": {
+    "hook": "¿Cómo te tratas cuando las cosas van mal?",
+    "description": "La Escala de Autocompasión (SCS) tiene 26 frases sobre cómo actúas contigo mismo/a en los momentos difíciles: con amabilidad o con dureza, sintiéndote parte de algo común o aislado/a, con perspectiva o atrapado/a en lo que sientes.",
+    "whatItMeasures": "Mide la autocompasión y sus seis componentes: autoamabilidad, autojuicio, humanidad común, aislamiento, mindfulness y sobreidentificación.",
+    "whoIsItFor": "Personas adultas que quieren registrar, con su profesional, cómo se tratan en los momentos difíciles.",
+    "howItWorks": [
+      "Respondes 26 frases de 1 (casi nunca) a 5 (casi siempre).",
+      "Ves la media total y la de cada componente, de 1 a 5."
+    ],
+    "faq": [
+      {
+        "q": "¿Es un diagnóstico?",
+        "a": "No. Es un cuestionario orientativo sobre cómo te tratas en los momentos difíciles; no mide ningún trastorno."
+      }
+    ]
+  }
+}
