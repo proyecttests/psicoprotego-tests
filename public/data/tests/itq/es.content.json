@@ -20,7 +20,7 @@
   },
   "whatItMeasures": {
     "heading": "¿Qué mide este test?",
-    "body": "El ITQ (International Trauma Questionnaire) es un cuestionario de 18 preguntas sobre el trastorno de estrés postraumático (TEPT) y el TEPT complejo tal como los define la CIE-11, la clasificación de la Organización Mundial de la Salud.\n\nSeis preguntas exploran los síntomas del TEPT en el último mes, en tres grupos: revivir la experiencia en el aquí y ahora, evitar lo que la recuerda y sentirse amenazado/a. Otras seis exploran las alteraciones que definen el TEPT complejo, en cómo la persona se siente normalmente: dificultad para regular las emociones, una imagen negativa de uno mismo y problemas en las relaciones. Las seis restantes preguntan cuánto afectan esos problemas a la vida social, al trabajo y a otras áreas.\n\nNo da una puntuación total: aplica a las respuestas las reglas de la CIE-11 (un síntoma cuenta a partir de «Moderadamente») y muestra además dos puntuaciones, de 0 a 24, para los síntomas de TEPT y las alteraciones del TEPT complejo. Lo publicaron Cloitre y colaboradores en 2018 y es de libre acceso. Usamos la versión en español latinoamericano, validada en Chile."
+    "body": "El ITQ (International Trauma Questionnaire) es un cuestionario de 18 preguntas sobre el trastorno de estrés postraumático (TEPT) y el TEPT complejo tal como los define la CIE-11, la clasificación de la Organización Mundial de la Salud.\n\nSeis preguntas exploran los síntomas del TEPT en el último mes, en tres grupos: revivir la experiencia en el aquí y ahora, evitar lo que la recuerda y sentirse amenazado/a. Otras seis exploran las alteraciones que definen el TEPT complejo, en cómo la persona se siente normalmente: dificultad para regular las emociones, una imagen negativa de uno mismo y problemas en las relaciones. Las seis restantes preguntan cuánto afectan esos problemas a la vida social, al trabajo y a otras áreas.\n\nNo da una puntuación total: aplica a las respuestas las reglas de la CIE-11 (un síntoma cuenta a partir de «Moderadamente») y muestra además dos puntuaciones, de 0 a 24, para los síntomas de TEPT y las alteraciones del TEPT complejo. Lo publicaron Cloitre y colaboradores en 2018 y es de libre acceso. Usamos la versión española de la Universidad de Granada."
   },
   "whoIsItFor": {
     "heading": "¿A quién está dirigido?",
@@ -33,16 +33,16 @@
     ],
     "limitations": [
       "No es una herramienta diagnóstica. Aplica los criterios de la CIE-11 a tus respuestas, pero no sustituye la valoración de un psicólogo/a o psiquiatra.",
-      "Usamos la versión en español latinoamericano, validada en Chile. En España hay estudios con el ITQ, pero no con esta versión en población general. [REVISAR: confirmar si basta o se busca la versión usada en España]",
+      "Usamos la versión española de la Universidad de Granada, validada en mujeres supervivientes de violencia de pareja. No hay todavía una validación española en población general.",
       "No pregunta qué ocurrió ni cuándo: el cuestionario original pide describir brevemente la experiencia y la fecha, y aquí no lo hacemos. [REVISAR: decidir si se añade]",
-      "Un síntoma cuenta a partir de «Moderadamente». Algunas copias en español dicen «más de 2»; seguimos el original de Cloitre et al. (2018), que cuenta desde 2.",
+      "Un síntoma cuenta a partir de «Moderadamente». La versión española dice «más de 2» en las reglas de corrección; seguimos el original de Cloitre et al. (2018), que cuenta desde 2.",
       "La depresión, la ansiedad y otros problemas comparten síntomas con el TEPT complejo.",
       "No está pensado para menores de edad (existe una versión para niños y adolescentes, el ITQ-CA)."
     ]
   },
   "howItWorks": {
     "heading": "Cómo funciona",
-    "body": "Antes de empezar, piensa en la experiencia traumática que más te perturba. El test consta de 18 preguntas con cinco opciones, de «Nada» a «Extremadamente». Las seis primeras preguntan cuánto te han molestado ciertos problemas durante el último mes; otras seis, cuán cierto es para ti lo que describen, pensando en cómo te sientes normalmente; y las demás, cómo te han afectado esos problemas en el último mes.\n\nEl resultado aplica los criterios de la CIE-11: indica si tus respuestas cumplen los del TEPT, los del TEPT complejo o ninguno, y muestra dos puntuaciones de 0 a 24.\n\nEsta herramienta se usa típicamente en el marco de una valoración o un seguimiento. Si ya estás en consulta, tu profesional puede decirte si te conviene completarla; si todavía no has consultado, el resultado puede servirte para llevar un registro orientativo a una primera cita.",
+    "body": "Antes de empezar, piensa en la experiencia traumática que más te perturba. El test consta de 18 preguntas con cinco opciones, de «Nada» a «Extremadamente». Las seis primeras preguntan cuánto te han molestado ciertos problemas durante el último mes; otras seis, cómo de cierto es para ti lo que describen, pensando en cómo te sientes normalmente; y las demás, cómo te han afectado esos problemas en el último mes.\n\nEl resultado aplica los criterios de la CIE-11: indica si tus respuestas cumplen los del TEPT, los del TEPT complejo o ninguno, y muestra dos puntuaciones de 0 a 24.\n\nEsta herramienta se usa típicamente en el marco de una valoración o un seguimiento. Si ya estás en consulta, tu profesional puede decirte si te conviene completarla; si todavía no has consultado, el resultado puede servirte para llevar un registro orientativo a una primera cita.",
     "steps": [
       "Piensas en la experiencia traumática que más te perturba.",
       "Respondes 18 preguntas con cinco opciones, de «Nada» a «Extremadamente».",
@@ -53,7 +53,7 @@
   },
   "validation": {
     "heading": "Validación científica",
-    "body": "El ITQ lo publicaron Cloitre y colaboradores en 2018 para medir el TEPT y el TEPT complejo de la CIE-11. Eligieron las preguntas con análisis estadísticos en una muestra comunitaria (1.051 personas) y otra clínica (247) del Reino Unido expuestas a experiencias traumáticas. Los autores lo describen como un cuestionario breve, sencillo y de libre acceso [1].\n\nLa versión en español latinoamericano la tradujeron Fresno, Ramos y colaboradores. En 2023 la validaron con 275 adultos jóvenes chilenos: la estructura de dos grandes factores (TEPT y alteraciones de la autoorganización) se ajustó bien, y las puntuaciones se relacionaron con el número de experiencias traumáticas, la ansiedad, la depresión y el riesgo suicida [2]. En España, Charak y colaboradores (2023) comprobaron su estructura en 225 adultos LGBTQ+ residentes en España [3]. Una revisión con metaanálisis de 62 estudios de 28 países (2025) encontró una fiabilidad alta: alfa de 0,90 para el total, 0,85 para el TEPT y 0,87 para las alteraciones de la autoorganización [4].",
+    "body": "El ITQ lo publicaron Cloitre y colaboradores en 2018 para medir el TEPT y el TEPT complejo de la CIE-11. Eligieron las preguntas con análisis estadísticos en una muestra comunitaria (1.051 personas) y otra clínica (247) del Reino Unido expuestas a experiencias traumáticas. Los autores lo describen como un cuestionario breve, sencillo y de libre acceso [1].\n\nLa versión española la tradujeron Fernández-Fillol, Daugherty, Hidalgo-Ruzzante y Pérez-García, de la Universidad de Granada. En 2025 la estudiaron en 340 mujeres supervivientes de violencia de pareja en España: la fiabilidad interna fue excelente, se confirmó un modelo de seis factores relacionados (los tres grupos de síntomas del TEPT y las tres alteraciones de la autoorganización) y las puntuaciones se relacionaron como se esperaba con otras medidas [2]. También en España, Charak y colaboradores (2023) comprobaron su estructura en 225 adultos LGBTQ+ [3]. Una revisión con metaanálisis de 62 estudios de 28 países (2025) encontró una fiabilidad alta: alfa de 0,90 para el total, 0,85 para el TEPT y 0,87 para las alteraciones de la autoorganización [4].",
     "references": [
       {
         "id": 1,
@@ -69,15 +69,15 @@
       },
       {
         "id": 2,
-        "authors": "Fresno A, Ramos Alvarado N, Núñez D, Ulloa JL, Arriagada J, Cloitre M, Bisson JI, Roberts NP, Shevlin M, Karatzias T",
-        "year": 2023,
-        "title": "Initial validation of the International Trauma Questionnaire (ITQ) in a sample of Chilean adults",
-        "journal": "Eur J Psychotraumatol",
-        "volume": "14",
-        "issue": "2",
-        "pages": "2263313",
-        "doi": "10.1080/20008066.2023.2263313",
-        "url": "https://doi.org/10.1080/20008066.2023.2263313"
+        "authors": "Fernández-Fillol C, Pérez-García M, Hidalgo-Ruzzante N",
+        "year": 2025,
+        "title": "Psychometric Properties of the ITQ for Measuring ICD-11 Complex PTSD in a Spanish Sample of Women Survivors of Intimate Partner Violence",
+        "journal": "Violence Against Women",
+        "volume": "32",
+        "issue": "3-4",
+        "pages": "974–996",
+        "doi": "10.1177/10778012251320585",
+        "url": "https://doi.org/10.1177/10778012251320585"
       },
       {
         "id": 3,

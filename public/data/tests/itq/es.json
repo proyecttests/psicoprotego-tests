@@ -5,7 +5,7 @@
   "version": "1.0",
   "scoringFunction": "scoreITQ",
   "disclaimerBefore": "Este cuestionario es una herramienta de cribado orientativa. **No es un diagnóstico clínico ni sustituye la valoración de un profesional de la salud mental.** Algunas preguntas se refieren a experiencias traumáticas y pueden remover recuerdos difíciles: puedes parar cuando quieras. Si tienes dudas o síntomas que te preocupan, consulta con un profesional.",
-  "instructions": "Por favor, piense en la experiencia traumática que más le perturba y responda a las siguientes preguntas relacionadas con dicha experiencia. Preguntas 1 a 6: cuánto le ha molestado cada problema durante el mes pasado. Preguntas 7 a 9 y 16 a 18: en el último mes, cómo le han afectado esos problemas. Preguntas 10 a 15: cuán cierto es para usted, pensando en cómo se siente, piensa acerca de sí mismo y se relaciona con los demás normalmente.",
+  "instructions": "Por favor, piense en la experiencia traumática que más le perturba y responda a las siguientes preguntas relacionadas con dicha experiencia. Preguntas 1 a 6: cuánto le ha molestado cada problema durante el pasado mes. Preguntas 7 a 9 y 16 a 18: en el último mes, cómo le han afectado esos problemas. Preguntas 10 a 15: cómo de cierto es para usted, pensando en cómo se siente, piensa acerca de sí mismo y se relaciona con los demás normalmente.",
   "responseOptions": [
     {
       "value": 0,
@@ -21,7 +21,7 @@
     },
     {
       "value": 3,
-      "label": "Mucho"
+      "label": "Bastante"
     },
     {
       "value": 4,
@@ -58,7 +58,7 @@
       "id": "q1",
       "type": "likert",
       "text": "¿Tener sueños perturbadores que reproducen parte de la experiencia o están claramente relacionados con la experiencia?",
-      "instructions": "Por favor, piense en la experiencia traumática que más le perturba y responda a las siguientes preguntas relacionadas con dicha experiencia. ¿Cuánto le ha molestado este problema durante el mes pasado?",
+      "instructions": "Por favor, piense en la experiencia traumática que más le perturba y responda a las siguientes preguntas relacionadas con dicha experiencia. ¿Cuánto le ha molestado este problema durante el pasado mes?",
       "scale": {
         "min": 0,
         "max": 4,
@@ -69,7 +69,7 @@
       "id": "q2",
       "type": "likert",
       "text": "¿Tener imágenes o recuerdos intensos que a veces vienen a su mente, en los cuales siente que la experiencia está ocurriendo de nuevo aquí y ahora?",
-      "instructions": "¿Cuánto le ha molestado este problema durante el mes pasado?",
+      "instructions": "¿Cuánto le ha molestado este problema durante el pasado mes?",
       "scale": {
         "min": 0,
         "max": 4,
@@ -80,7 +80,7 @@
       "id": "q3",
       "type": "likert",
       "text": "¿Evitar pensamientos, sentimientos, sensaciones físicas u otros estímulos internos que le recuerden la experiencia?",
-      "instructions": "¿Cuánto le ha molestado este problema durante el mes pasado?",
+      "instructions": "¿Cuánto le ha molestado este problema durante el pasado mes?",
       "scale": {
         "min": 0,
         "max": 4,
@@ -91,7 +91,7 @@
       "id": "q4",
       "type": "likert",
       "text": "¿Evitar personas, lugares, conversaciones, objetos, actividades, situaciones u otros estímulos externos que le recuerden la experiencia?",
-      "instructions": "¿Cuánto le ha molestado este problema durante el mes pasado?",
+      "instructions": "¿Cuánto le ha molestado este problema durante el pasado mes?",
       "scale": {
         "min": 0,
         "max": 4,
@@ -102,7 +102,7 @@
       "id": "q5",
       "type": "likert",
       "text": "¿Estar \"súper alerta,\" vigilante o en guardia?",
-      "instructions": "¿Cuánto le ha molestado este problema durante el mes pasado?",
+      "instructions": "¿Cuánto le ha molestado este problema durante el pasado mes?",
       "scale": {
         "min": 0,
         "max": 4,
@@ -113,7 +113,7 @@
       "id": "q6",
       "type": "likert",
       "text": "¿Sentirse sobresaltado/a o asustarse fácilmente?",
-      "instructions": "¿Cuánto le ha molestado este problema durante el mes pasado?",
+      "instructions": "¿Cuánto le ha molestado este problema durante el pasado mes?",
       "scale": {
         "min": 0,
         "max": 4,
@@ -123,7 +123,7 @@
     {
       "id": "q7",
       "type": "likert",
-      "text": "¿Han afectado sus relaciones interpersonales o a su vida social?",
+      "text": "¿Han afectado a sus relaciones o a su vida social?",
       "instructions": "En el último mes, si ha tenido alguno de los problemas anteriormente mencionados, indique cómo le han afectado:",
       "scale": {
         "min": 0,
@@ -134,7 +134,7 @@
     {
       "id": "q8",
       "type": "likert",
-      "text": "¿Han afectado su trabajo o su capacidad para trabajar?",
+      "text": "¿Han afectado a su trabajo o su capacidad para trabajar?",
       "instructions": "En el último mes, si ha tenido alguno de los problemas anteriormente mencionados, indique cómo le han afectado:",
       "scale": {
         "min": 0,
@@ -145,7 +145,7 @@
     {
       "id": "q9",
       "type": "likert",
-      "text": "¿Han afectado otras áreas importantes de su vida, como la crianza de sus hijos o hijas, su desempeño en la escuela o en la universidad, u otras actividades importantes?",
+      "text": "¿Han afectado a alguna otra área importante de su vida, como la crianza de sus hijos o hijas, el trabajo en la escuela o en la universidad, u otras actividades importantes?",
       "instructions": "En el último mes, si ha tenido alguno de los problemas anteriormente mencionados, indique cómo le han afectado:",
       "scale": {
         "min": 0,
@@ -157,7 +157,7 @@
       "id": "q10",
       "type": "likert",
       "text": "Cuando estoy molesto/a, tardo bastante tiempo en calmarme.",
-      "instructions": "Las preguntas siguientes se refieren a la forma en que usted normalmente se siente, a la manera habitual en que piensa acerca de sí mismo y el modo en que normalmente se relaciona con los demás. ¿Cuán cierto es para usted?",
+      "instructions": "Las preguntas se refieren a la forma en que usted normalmente se siente, a la manera habitual en que piensa acerca de sí mismo y el modo en que normalmente se relaciona con los demás. Conteste cada una de las siguientes preguntas pensando en cómo de cierto es cada ítem para usted.",
       "scale": {
         "min": 0,
         "max": 4,
@@ -167,8 +167,8 @@
     {
       "id": "q11",
       "type": "likert",
-      "text": "Me siento desconectado/a emocionalmente o emocionalmente apagado/a",
-      "instructions": "¿Cuán cierto es para usted?",
+      "text": "Me siento aletargado/a o emocionalmente apagado/a.",
+      "instructions": "¿Cómo de cierto es para usted?",
       "scale": {
         "min": 0,
         "max": 4,
@@ -178,8 +178,8 @@
     {
       "id": "q12",
       "type": "likert",
-      "text": "Me siento como un/a fracasado/a",
-      "instructions": "¿Cuán cierto es para usted?",
+      "text": "Me siento fracasado/a.",
+      "instructions": "¿Cómo de cierto es para usted?",
       "scale": {
         "min": 0,
         "max": 4,
@@ -189,8 +189,8 @@
     {
       "id": "q13",
       "type": "likert",
-      "text": "Siento que no valgo nada",
-      "instructions": "¿Cuán cierto es para usted?",
+      "text": "Me siento inútil.",
+      "instructions": "¿Cómo de cierto es para usted?",
       "scale": {
         "min": 0,
         "max": 4,
@@ -200,8 +200,8 @@
     {
       "id": "q14",
       "type": "likert",
-      "text": "Me siento distante o alejado/a de las personas",
-      "instructions": "¿Cuán cierto es para usted?",
+      "text": "Me siento distante o aislado/a de la gente.",
+      "instructions": "¿Cómo de cierto es para usted?",
       "scale": {
         "min": 0,
         "max": 4,
@@ -212,7 +212,7 @@
       "id": "q15",
       "type": "likert",
       "text": "Me resulta difícil estar emocionalmente cercano/a a la gente.",
-      "instructions": "¿Cuán cierto es para usted?",
+      "instructions": "¿Cómo de cierto es para usted?",
       "scale": {
         "min": 0,
         "max": 4,
@@ -222,8 +222,8 @@
     {
       "id": "q16",
       "type": "likert",
-      "text": "¿Han generado preocupación o malestar sobre sus relaciones o su vida social?",
-      "instructions": "En el último mes, si ha tenido alguno de los problemas mencionados respecto a sus emociones, creencias sobre usted mismo o dificultad en sus relaciones, indique cómo le han afectado:",
+      "text": "¿Han creado preocupación o angustia sobre sus relaciones o su vida social?",
+      "instructions": "En el mes pasado, si ha tenido alguno de los problemas emocionales, con uno mismo o con los demás anteriormente mencionados, indique cómo le han afectado:",
       "scale": {
         "min": 0,
         "max": 4,
@@ -233,8 +233,8 @@
     {
       "id": "q17",
       "type": "likert",
-      "text": "¿Han afectado su trabajo o su capacidad para trabajar?",
-      "instructions": "En el último mes, si ha tenido alguno de los problemas mencionados respecto a sus emociones, creencias sobre usted mismo o dificultad en sus relaciones, indique cómo le han afectado:",
+      "text": "¿Han afectado a su trabajo o a su capacidad para trabajar?",
+      "instructions": "En el mes pasado, si ha tenido alguno de los problemas emocionales, con uno mismo o con los demás anteriormente mencionados, indique cómo le han afectado:",
       "scale": {
         "min": 0,
         "max": 4,
@@ -244,8 +244,8 @@
     {
       "id": "q18",
       "type": "likert",
-      "text": "¿Han afectado otras áreas importantes de su vida, como la crianza de sus hijos o hijas, su desempeño en la escuela o en la universidad, u otras actividades importantes?",
-      "instructions": "En el último mes, si ha tenido alguno de los problemas mencionados respecto a sus emociones, creencias sobre usted mismo o dificultad en sus relaciones, indique cómo le han afectado:",
+      "text": "¿Han afectado a otras áreas importantes de su vida, como la crianza de sus hijos o hijas, el trabajo en la escuela o en la universidad, u otras actividades importantes?",
+      "instructions": "En el mes pasado, si ha tenido alguno de los problemas emocionales, con uno mismo o con los demás anteriormente mencionados, indique cómo le han afectado:",
       "scale": {
         "min": 0,
         "max": 4,
