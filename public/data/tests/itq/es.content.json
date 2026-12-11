@@ -34,7 +34,7 @@
     "limitations": [
       "No es una herramienta diagnóstica. Aplica los criterios de la CIE-11 a tus respuestas, pero no sustituye la valoración de un psicólogo/a o psiquiatra.",
       "Usamos la versión española de la Universidad de Granada, validada en mujeres supervivientes de violencia de pareja. No hay todavía una validación española en población general.",
-      "No pregunta qué ocurrió ni cuándo: el cuestionario original pide describir brevemente la experiencia y la fecha, y aquí no lo hacemos. [REVISAR: decidir si se añade]",
+      "No pregunta qué ocurrió ni cuándo: el cuestionario original pide describir brevemente la experiencia y la fecha, y aquí no lo hacemos porque no cuenta para el resultado.",
       "Un síntoma cuenta a partir de «Moderadamente». La versión española dice «más de 2» en las reglas de corrección; seguimos el original de Cloitre et al. (2018), que cuenta desde 2.",
       "La depresión, la ansiedad y otros problemas comparten síntomas con el TEPT complejo.",
       "No está pensado para menores de edad (existe una versión para niños y adolescentes, el ITQ-CA)."
